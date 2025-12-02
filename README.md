@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Yugal 👋
 
-<!--
-**yugalredhu097/yugalredhu097** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student passionate about Data Structures and Algorithms and consistent problem-solving.
 
-Here are some ideas to get you started:
+I solve DSA problems daily using C++, commit my progress on GitHub, and aim to build strong fundamentals for future development and interviews.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I'm Doing Right Now
+
+- 📌 Solving LeetCode & GFG problems daily  
+- ⚙️ Learning Git & GitHub workflow  
+- 🧠 Building a clean DSA repository (dsa-solutions)  
+- 🌱 Preparing to learn Web Development soon  
+
+---
+
+## 💻 Tech Stack
+
+- **Languages:** C++  
+- **Platforms:** LeetCode, GeeksforGeeks  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📂 Current Projects
+
+- 🔹 **dsa-solutions** — Daily practice problems, explanations & clean C++ solutions  
+
+---
+
+## 🎯 Goals for 2025
+
+- 🌟 Maintain daily coding consistency  
+- 📚 Master core DSA concepts  
+- 🏗️ Start web development projects  
+- 💼 Build a strong portfolio and prepare for internships  
+
+---
+
+## 📫 Connect With Me
+
+(You can add these later)
+
+- LinkedIn: *coming soon*  
+- Email: *coming soon*  
+
+---
+
+Thanks for visiting my profile! ✨  
+Happy coding! 🚀
