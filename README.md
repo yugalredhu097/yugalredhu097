@@ -42,8 +42,8 @@ I solve DSA problems daily using C++, commit my progress on GitHub, and aim to b
 
 (You can add these later)
 
-- LinkedIn: *coming soon*  
-- Email: *coming soon*  
+- LinkedIn: https://www.linkedin.com/in/yugal-redhu-a8ab82385/  
+- Email: yugalredhu@gmail.com  
 
 ---
 
