@@ -1,57 +1,41 @@
-# Hi, I'm Yugal 👋
+<!-- Header Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a0f14,100:8b0000&height=210&section=header&text=YUGAL&fontSize=68&fontColor=f5f5f5&fontAlignY=38&desc=ASPIRING%20BACKEND%20ENGINEER%20%E2%80%A2%20JAPAN&descAlignY=62&descSize=16&animation=fadeIn" alt="Yugal" />
+</div>
 
-## Aspiring Backend Software Engineer (Japan) | Java & DSA | Learning Basic Japanese
+<!-- Typing Subtitle -->
+<div align="center">
+  <a href="https://github.com/yugalredhu097">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=E63946&center=true&vCenter=true&width=650&lines=Aspiring+Backend+Software+Engineer+%2F%2F+Japan;Java+%E2%80%A2+C%2B%2B+%E2%80%A2+Data+Structures+%26+Algorithms;Clean+Architecture+%E2%80%A2+System+Thinking+%E2%80%A2+Reliability;Learning+Japanese+%E2%80%A2+Steady+Progress+Every+Day" alt="Typing SVG" />
+  </a>
+</div>
 
-I’m a Computer Science student preparing for backend software engineering roles in Japan, with a strong focus on building solid fundamentals, consistency, and a long-term engineering mindset.
+<p align="center">
+  <sub><code>改善 (KAIZEN)</code> &nbsp;•&nbsp; <code>職人 (SHOKUNIN)</code> &nbsp;•&nbsp; <code>継続 (KEIZOKU)</code></sub>
+</p>
 
-I actively practice Data Structures and Algorithms to strengthen my problem-solving skills and deepen my understanding of core computer science concepts. I believe in learning things properly, writing clean and maintainable code, and improving steadily rather than chasing shortcuts.
-
-I’m particularly interested in backend development, system thinking, and building reliable software—values I strongly admire in Japanese engineering culture.
-
-Alongside my technical preparation, I’m currently learning basic Japanese to better understand the language, work culture, and communication style in Japanese teams.
-
----
-
-## 🚀 What I’m Doing Right Now
-
-- 📌 Solving DSA problems consistently (LeetCode & GFG)  
-- ⚙️ Strengthening Git & GitHub workflows  
-- 🧠 Maintaining a clean and well-structured DSA repository  
-- 🌱 Preparing to start backend and web development projects  
+<br/>
 
 ---
 
-## 💻 Tech Stack
+### `一` &nbsp; 概要 — About Me
 
-- **Languages:** Java, C++  
-- **Core Focus:** Data Structures & Algorithms  
-- **Tools:** Git, GitHub, VS Code  
-- **Platforms:** LeetCode, GeeksforGeeks  
+I’m **Yugal**, a Computer Science student preparing for **Backend Software Engineering roles in Japan**.  
+My focus is simple: build unshakable fundamentals, stay consistent, and think long-term.
 
----
+I practice **Data Structures & Algorithms** daily to sharpen problem-solving and deepen my grasp of core computer science. Rather than chasing shortcuts, I believe in understanding how systems truly work and writing clean, dependable, and maintainable code—principles I deeply respect in Japanese engineering culture.
 
-## 📂 Current Work
+Alongside technical preparation, I am learning **basic Japanese** to better understand the language, workplace culture, and communication style of engineering teams in Japan.
 
-- 🔹 **dsa-solutions**  
-  A structured repository containing daily DSA practice problems with clean, readable solutions and explanations.
+```java
+public class Yugal {
+    private final String role        = "Aspiring Backend Software Engineer";
+    private final String target      = "Japan";
+    private final String[] languages = {"Java", "C++"};
+    private final String learning    = "Backend Systems & Basic Japanese (日本語)";
+    private final String mindset     = "Fundamentals first. No shortcuts. Steady kaizen.";
 
----
-
-## 🎯 Long-Term Goals
-
-- Build strong backend engineering fundamentals  
-- Develop reliable and maintainable software systems  
-- Grow into a dependable software engineer  
-- Prepare for backend roles and internships in Japan  
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/yugal-redhu-a8ab82385/  
-- Email: yugalredhu@gmail.com  
-
----
-
-Thanks for visiting my profile.  
-I believe in steady progress, continuous improvement, and learning with intention.
+    public String dailyRoutine() {
+        return "Solve DSA -> Refactor cleanly -> Build systems -> Repeat";
+    }
+}
