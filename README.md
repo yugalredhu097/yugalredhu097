@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="assets/light-yagami-banner.png" alt="Yugal — AI Inference, Data and Systems" />
+  <img width="100%" src="assets/profile-banner.png" alt="Welcome to my profile" />
 </div>
 
 <div align="center">
