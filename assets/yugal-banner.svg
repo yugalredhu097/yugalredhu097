@@ -1,50 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Yugal — AI inference engineering</title>
-  <desc id="desc">A red and black banner with Yugal's name and an animated katana.</desc>
+  <title id="title">Yugal — AI inference profile banner</title>
+  <desc id="desc">Crimson and black anime inspired profile banner with subtle animated movement.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1">
-      <stop stop-color="#09090b"/>
-      <stop offset=".52" stop-color="#28090e"/>
-      <stop offset="1" stop-color="#8f101c"/>
+    <linearGradient id="shade" x2="1">
+      <stop stop-color="#08080a" stop-opacity=".94"/><stop offset=".52" stop-color="#12090b" stop-opacity=".7"/><stop offset="1" stop-color="#170609" stop-opacity=".04"/>
     </linearGradient>
-    <linearGradient id="blade" x2="0" y2="1">
-      <stop stop-color="#fff"/>
-      <stop offset=".48" stop-color="#f3dada"/>
-      <stop offset="1" stop-color="#9c2631"/>
-    </linearGradient>
-    <linearGradient id="slash" x2="1">
-      <stop stop-color="#ff4657" stop-opacity="0"/>
-      <stop offset=".55" stop-color="#ff4657" stop-opacity=".7"/>
-      <stop offset="1" stop-color="#ffb2b8" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="glow" x="-.5" y="-.5" width="2" height="2">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="rule" x2="1"><stop stop-color="#e21d32" stop-opacity="0"/><stop offset=".35" stop-color="#ed2638"/><stop offset="1" stop-color="#ed2638" stop-opacity="0"/></linearGradient>
+    <filter id="red-glow" x="-.4" y="-.4" width="1.8" height="1.8"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="300" rx="8" fill="url(#bg)"/>
-  <circle cx="988" cy="151" r="112" fill="#dc2637" opacity=".12"/>
-  <circle cx="988" cy="151" r="78" fill="#dc2637" opacity=".12"/>
-  <path d="M0 258H1200" stroke="#f03848" stroke-opacity=".24"/>
-  <path d="M0 260H720" stroke="url(#slash)" stroke-width="2"/>
-  <text x="78" y="145" fill="#fff3f3" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="10">YUGAL</text>
-  <text x="84" y="188" fill="#f08a93" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="5">AI INFERENCE  /  SYSTEMS  /  KAIZEN</text>
-  <g opacity=".55" fill="#f4d8d8" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="3">
-    <text x="86" y="228">BUILDING TOWARD THE EDGE OF INTELLIGENCE</text>
-  </g>
-  <g transform="translate(990 151)" filter="url(#glow)">
-    <g>
-      <animateTransform attributeName="transform" type="rotate" values="-13;3;-13" dur="5s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" additive="sum" type="translate" values="-8 5;8 -5;-8 5" dur="5s" repeatCount="indefinite"/>
-      <path d="M-13 48 L-5 35 L7 -91 Q8 -99 12 -105 Q15 -99 14 -91 L6 35 L18 48 L12 54 L-8 54 Z" fill="url(#blade)" stroke="#fff" stroke-width="1.2"/>
-      <path d="M-11 38 L17 43" stroke="#6f111a" stroke-width="7" stroke-linecap="round"/>
-      <path d="M-8 42 L14 46" stroke="#f1c5c8" stroke-width="1.5"/>
-      <path d="M1 52 L-1 105 Q2 118 7 105 L10 52" fill="#151013" stroke="#c7a2a4" stroke-width="2"/>
-      <path d="M0 61 L9 67 M0 73 L8 79 M0 85 L8 91 M0 97 L7 103" stroke="#b71d2a" stroke-width="3"/>
-      <circle cx="3" cy="51" r="5" fill="#c1121f" stroke="#f2c9cc" stroke-width="1.5"/>
-    </g>
-  </g>
-  <path d="M770 253 C865 225 929 228 1040 241 S1152 256 1200 240" fill="none" stroke="url(#slash)" stroke-width="2" opacity=".8">
-    <animate attributeName="opacity" values=".15;.9;.15" dur="3s" repeatCount="indefinite"/>
-  </path>
+  <g><image href="https://raw.githubusercontent.com/yugalredhu097/yugalredhu097/main/assets/light-yagami-banner.png" width="1200" height="300" preserveAspectRatio="xMidYMid slice"/><animateTransform attributeName="transform" type="translate" values="0 0;-5 0;0 0" dur="8s" repeatCount="indefinite"/></g>
+  <rect width="1200" height="300" fill="url(#shade)"/>
+  <path d="M0 252H840" stroke="url(#rule)" stroke-width="1"/><path d="M84 251H470" stroke="#e21d32" stroke-width="2" opacity=".8"/>
+  <text x="82" y="133" fill="#f6eeee" font-family="Arial,Helvetica,sans-serif" font-size="71" font-weight="700" letter-spacing="10">YUGAL</text>
+  <text x="87" y="176" fill="#ed5260" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" letter-spacing="4">INFERENCE / DATA / SYSTEMS</text>
+  <path d="M90 214H360" stroke="#eee" stroke-opacity=".25"/>
+  <circle cx="1122" cy="43" r="2" fill="#ff3448" filter="url(#red-glow)"><animate attributeName="opacity" values=".25;1;.25" dur="2.6s" repeatCount="indefinite"/></circle>
 </svg>
